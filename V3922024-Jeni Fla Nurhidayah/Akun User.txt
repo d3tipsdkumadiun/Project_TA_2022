@@ -1,0 +1,9 @@
+Akun User
+
+Admin
+- email: admin@mail.com
+- password : ad123min
+
+Customer
+- email : customer@mail.com
+- password : add12345
